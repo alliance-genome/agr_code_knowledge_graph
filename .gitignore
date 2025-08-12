@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Neo4j
+*.db
+*.log
+neo4j-data/
+imports/
+logs/
+
+# Config
+config/neo4j.yml
+config/github.yml
+.env
+
+# Cache
+.cache/
+*.cache
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# MCP Server
+mcp-server/sessions/
+mcp-server/logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Generated graphs
+graphs/
+exports/
+*.cypher
+*.graphml
+
+# Documentation build
+docs/_build/
+docs/.sphinx/

@@ -1,0 +1,87 @@
+# Alliance Genome Repository Configuration
+# List of repositories to scan and analyze
+
+repositories:
+  # Core AGR repositories
+  - name: agr_java_software
+    url: https://github.com/alliance-genome/agr_java_software
+    languages: [java, xml]
+    description: "Main Alliance Java backend services"
+    
+  - name: agr_curation_api
+    url: https://github.com/alliance-genome/agr_curation_api
+    languages: [java]
+    description: "Curation API services"
+    
+  - name: agr_literature_service
+    url: https://github.com/alliance-genome/agr_literature_service
+    languages: [python]
+    description: "Literature curation and processing"
+    
+  - name: agr_literature_ui
+    url: https://github.com/alliance-genome/agr_literature_ui
+    languages: [javascript, typescript]
+    description: "Literature UI frontend"
+    
+  - name: agr_preprocess
+    url: https://github.com/alliance-genome/agr_preprocess
+    languages: [python]
+    description: "Data preprocessing pipelines"
+    
+  - name: agr_loader
+    url: https://github.com/alliance-genome/agr_loader
+    languages: [python]
+    description: "Data loading pipelines"
+    
+  - name: agr_schemas
+    url: https://github.com/alliance-genome/agr_schemas
+    languages: [json, yaml]
+    description: "Alliance data schemas"
+    
+  - name: agr_file_generator
+    url: https://github.com/alliance-genome/agr_file_generator
+    languages: [python]
+    description: "File generation utilities"
+
+  # Additional repositories can be added here
+  
+# Scan configuration
+scan_config:
+  # Maximum depth for dependency analysis
+  max_depth: 3
+  
+  # File patterns to include
+  include_patterns:
+    - "*.py"
+    - "*.java"
+    - "*.js"
+    - "*.ts"
+    - "*.jsx"
+    - "*.tsx"
+    - "*.sh"
+    - "*.yml"
+    - "*.yaml"
+    - "*.json"
+    - "Dockerfile"
+    - "Makefile"
+    
+  # File patterns to exclude
+  exclude_patterns:
+    - "node_modules/**"
+    - "venv/**"
+    - "target/**"
+    - "build/**"
+    - "dist/**"
+    - "*.min.js"
+    - "*.map"
+    - "test/**"
+    - "tests/**"
+    
+  # Parse configuration files
+  parse_configs: true
+  
+  # Track imports and dependencies
+  track_dependencies: true
+  
+  # Extract API endpoints
+  extract_endpoints: true

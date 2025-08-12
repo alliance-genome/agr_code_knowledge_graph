@@ -1,0 +1,59 @@
+# Neo4j Configuration
+# Copy this file to neo4j.yml and update with your credentials
+
+connection:
+  uri: "bolt://localhost:7687"
+  username: "neo4j"
+  password: "your-password-here"
+  database: "neo4j"  # or a custom database name
+
+# Graph schema configuration
+schema:
+  # Node labels
+  nodes:
+    - Repository
+    - File
+    - Class
+    - Function
+    - Method
+    - Variable
+    - Import
+    - Endpoint
+    - Configuration
+    - Pipeline
+    
+  # Relationship types
+  relationships:
+    - CONTAINS
+    - DEFINES
+    - IMPORTS
+    - CALLS
+    - USES
+    - DEPENDS_ON
+    - EXPOSES
+    - CONFIGURES
+    - FLOWS_TO
+    
+  # Indexes for performance
+  indexes:
+    - label: Repository
+      property: name
+    - label: File
+      property: path
+    - label: Function
+      property: name
+    - label: Class
+      property: name
+    - label: Endpoint
+      property: path
+      
+# Import configuration
+import:
+  batch_size: 1000
+  use_transactions: true
+  clear_existing: false
+  
+# Query configuration  
+query:
+  timeout: 30  # seconds
+  max_results: 1000
